@@ -158,6 +158,20 @@ J(A, B) = \frac{|A \cap B|}{|A \cup B|},
 
 Результаты сведены в табл.~\ref{tab:results}; зависимости времени и стабильности от условий показаны на рис.~\ref{fig:time} и рис.~\ref{fig:stability}. Спойлер: счет по очкам получился неожиданный.
 
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.75\linewidth]{graph_time.png}
+  \caption{Сравнение времени вычисления объяснений для одного объекта}
+  \label{fig:time}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.75\linewidth]{graph_stability.png}
+  \caption{Зависимость стабильности объяснений от уровня шума во входных данных}
+  \label{fig:stability}
+\end{figure}
+
 \begin{table}[htbp]
   \caption{Результаты сравнения. Стабильность - индекс Жаккара по топ-3 признакам при шуме 10\%; точность - качество классификатора на зашумленном тесте (для LIME и SHAP общая, так как они объясняют один и тот же лес); читаемость - оценка автора по шкале 1--5}
   \label{tab:results}
